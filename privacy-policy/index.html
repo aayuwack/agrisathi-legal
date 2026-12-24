@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — AgriSathi</title>
+    <meta name="description" content="AgriSathi Privacy Policy: Google Sign-In, Firebase Authentication, local agriculture and poultry records, backups, account deletion, and data handling." />
+    <link rel="canonical" href="https://aayuwack.github.io/agrisathi-legal/privacy-policy/" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="../">
+          <img class="brand-mark" src="../assets/Agri%20Sathi.svg" alt="AgriSathi logo" width="42" height="42" />
+          <span class="brand-text"><span class="brand-name">AgriSathi</span><span class="brand-tagline">Farm &amp; Poultry Management</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="../">Home</a><a href="./" aria-current="page">Privacy Policy</a><a href="../terms/">Terms</a><a href="../delete-account/">Delete Account</a><a href="../contact/">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <div class="container">
+        <div class="hero">
+          <span class="eyebrow">Legal &amp; Privacy</span>
+          <h1>Privacy Policy</h1>
+          <p>This policy describes information AgriSathi processes for sign-in and information you keep in the app. It distinguishes Firebase Authentication from farm and poultry records stored locally on your device.</p>
+          <div class="meta-grid">
+            <div class="meta-item"><span class="meta-label">Application</span><span class="meta-value">AgriSathi</span></div>
+            <div class="meta-item"><span class="meta-label">Package ID</span><span class="meta-value">com.aayushlamichhane.agrisathi</span></div>
+            <div class="meta-item"><span class="meta-label">Developer</span><span class="meta-value">Aayush Lamichhane</span></div>
+            <div class="meta-item"><span class="meta-label">Effective date</span><span class="meta-value">23 December 2026</span></div>
+            <div class="meta-item"><span class="meta-label">Last updated</span><span class="meta-value">24 December 2026</span></div>
+          </div>
+        </div>
+        <div class="note note--warning">
+          <p class="note-title">Draft notice — developer confirmation required</p>
+          <p>This policy is not final. Firebase and Google OAuth settings, the services in the actual release build, and final policy consistency and retention details remain pending verification. Keep this notice until those confirmations are complete.</p>
+        </div>
+        <div class="page-layout">
+          <details class="toc" open>
+            <summary>On this page</summary><p class="toc-title">Contents</p>
+            <ol class="toc-list">
+              <li><a href="#overview">1. Overview</a></li>
+              <li><a href="#information">2. Information processed</a></li>
+              <li><a href="#local-records">3. Local farm and poultry records</a></li>
+              <li><a href="#authentication">4. Google Sign-In and Firebase Authentication</a></li>
+              <li><a href="#backup">5. Backup and restore</a></li>
+              <li><a href="#sharing">6. Sharing and third parties</a></li>
+              <li><a href="#security">7. Storage and security</a></li>
+              <li><a href="#retention">8. Retention and deletion</a></li>
+              <li><a href="#audience">9. Intended audience</a></li>
+              <li><a href="#pending">10. Pending developer verification</a></li>
+              <li><a href="#contact">11. Contact and privacy requests</a></li>
+            </ol>
+          </details>
+          <div class="content">
+            <article class="card">
+              <section id="overview" class="section-anchor">
+                <h2>1. Overview</h2>
+                <p>AgriSathi (<code>com.aayushlamichhane.agrisathi</code>) is an offline-first Android application for adult farmers and farm owners to manage agriculture and poultry records. The app uses Google Sign-In with Firebase Authentication. Farm, agricultural, poultry, financial and expense records are stored in the app's local Drift/SQLite database.</p>
+                <p>Firebase account deletion does not automatically delete the local SQLite database. This website does not delete accounts automatically; users may delete their account in the app or request help by email at <a href="mailto:agrisathi18@gmail.com">agrisathi18@gmail.com</a>.</p>
+              </section>
+              <section id="information" class="section-anchor">
+                <h2>2. Information processed</h2>
+                <h3>Google sign-in profile and authentication</h3>
+                <p>When you choose Google Sign-In, Google provides an identity token used with Firebase Authentication. AgriSathi may display your name, email address and profile photo when those fields are available from the signed-in profile. The app uses Firebase Authentication to create and maintain the authentication account and session. The app does not receive your Google password.</p>
+                <p>The precise OAuth consent-screen scopes and final Firebase project settings have not been independently confirmed for the release build. Those configuration details are pending developer verification; this policy does not state unverified scopes or additional Firebase services.</p>
+                <h3>Records and preferences you enter</h3>
+                <p>Records you enter in AgriSathi are stored locally on your device. These can include farm and agricultural information, poultry management records, and financial and expense information. App preferences are also kept locally.</p>
+              </section>
+              <section id="local-records" class="section-anchor">
+                <h2>3. Local farm and poultry records</h2>
+                <p>AgriSathi uses Drift with SQLite for offline-first storage. The database includes ten tables covering:</p>
+                <ul>
+                  <li>Farms, crop catalogue, crop cycles, farm activities, activity expenses and harvests;</li>
+                  <li>Poultry batches, chick arrivals, egg production and poultry expenses.</li>
+                </ul>
+                <p>These records may contain names, locations or notes you enter, crop and farm details, production quantities, dates, supplier information, prices, income, and expense amounts. Do not enter information you do not want stored on the device. AgriSathi does not provide automatic cloud backup or automatic cloud synchronization for these records.</p>
+              </section>
+              <section id="authentication" class="section-anchor">
+                <h2>4. Google Sign-In and Firebase Authentication</h2>
+                <p>Google Sign-In authenticates you with Google and supplies an identity token that AgriSathi uses with Firebase Authentication. Profile fields such as name, email and photo are shown where available. Authentication requires an internet connection and is provided by Google and Firebase under their applicable terms and privacy practices.</p>
+                <p>AgriSathi includes an account-deletion flow for the Firebase Authentication account. Firebase may require a recent sign-in; if so, the app asks you to authenticate again with Google and retries deletion. After successful deletion, the app attempts to clear its Google and Firebase sign-in sessions. This process does not delete your Google account or local farm and poultry records.</p>
+                <p>Pending verification: the final OAuth scopes, Firebase Console settings and Firebase services enabled in the release build must be checked by the developer. No claim about additional Firebase services is made here.</p>
+              </section>
+              <section id="backup" class="section-anchor">
+                <h2>5. Backup and restore</h2>
+                <p>AgriSathi's JSON backup format is version 2 and supports all ten Drift database tables listed above. The app can read version 1 backups for backward compatibility. Restore offers merge mode, which keeps existing records and imports eligible records, and replace mode, which replaces local records with the selected backup. Replace mode can remove existing local data.</p>
+                <p>To export a backup, the app writes a JSON file and opens the Android share sheet. You choose whether and where to save or send it. A destination selected in the share sheet may store or transmit the file using that provider's services; AgriSathi does not control that destination. A backup may contain the records listed in section 3. Restore uses a JSON file you select. These features are not cloud synchronization or automatic cloud backup.</p>
+              </section>
+              <section id="sharing" class="section-anchor">
+                <h2>6. Sharing and third parties</h2>
+                <p>Google and Firebase are involved in Google sign-in and Firebase Authentication. Android's system share sheet and file picker are used for user-initiated backup sharing and restore. When you select a sharing destination, that destination may process the file under its own terms and privacy policy.</p>
+                <p>Google's and Firebase's published information is available at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a>. Which Firebase services and project settings are active in the actual release build remains pending developer verification. This policy does not assert unverified analytics, advertising, or other Firebase configuration.</p>
+              </section>
+              <section id="security" class="section-anchor">
+                <h2>7. Storage and security</h2>
+                <p>Farm and poultry records are stored in the app's local SQLite database. Access and protection depend on the Android device, operating system and app storage environment. This policy does not promise a particular encryption implementation or security guarantee. Protect your device and take care when saving or sharing backup files.</p>
+                <p>Authentication information is handled through Google and Firebase Authentication. Their systems and the project's final configuration are subject to developer verification; see section 10.</p>
+              </section>
+              <section id="retention" class="section-anchor">
+                <h2>8. Retention and deletion</h2>
+                <p>Local SQLite records remain on the device after Firebase account deletion. Account deletion does not automatically clear, overwrite or uninstall the local database. To separately remove local app data, use Android Settings → Apps → AgriSathi → Storage (menu labels vary by device) and clear the app's storage, or uninstall AgriSathi. This may permanently remove records that have not been backed up. Backup files saved or shared elsewhere must be removed separately from those locations.</p>
+                <p>Deleting the Firebase Authentication account deletes that AgriSathi Firebase Authentication account and its associated authentication profile through Firebase's account-deletion operation. It does not delete your Google account. The exact handling of provider-side logs, backups or other Firebase project data depends on settings and provider policies that are pending developer verification. No fixed retention period or additional retention exception is stated here.</p>
+                <p>For detailed account deletion instructions, use the public <a href="../delete-account/">Delete Account page</a>. You can also contact the developer for privacy or data-related requests.</p>
+              </section>
+              <section id="audience" class="section-anchor">
+                <h2>9. Intended audience</h2>
+                <p>AgriSathi is intended for adult farmers and farm owners. Children are not the intended audience. The app's audience declaration and any applicable child-safety statements should be reviewed in the relevant store settings by the developer.</p>
+              </section>
+              <section id="pending" class="section-anchor">
+                <h2>10. Pending developer verification</h2>
+                <p>This document remains a draft until the following are confirmed:</p>
+                <ul>
+                  <li>Firebase Console and Google OAuth settings, including consent-screen configuration;</li>
+                  <li>Firebase services enabled in the actual release build;</li>
+                  <li>Final consistency of this policy with the release build and confirmation of applicable data-retention behavior.</li>
+                </ul>
+                <p>Do not remove the draft notice until these items have been reviewed and confirmed.</p>
+              </section>
+              <section id="contact" class="section-anchor">
+                <h2>11. Contact and privacy requests</h2>
+                <p>For general support, privacy questions, account deletion requests or other data-related requests, email <a href="mailto:agrisathi18@gmail.com">agrisathi18@gmail.com</a>. Please include “AgriSathi” and the type of request in the subject, and the Google account email used with the app if relevant. Do not send passwords, sign-in codes or identity tokens.</p>
+                <p>See the <a href="../contact/">Contact page</a> or the <a href="../delete-account/">Delete Account page</a>. The developer is Aayush Lamichhane; no business address is published.</p>
+              </section>
+            </article>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer"><div class="container footer-inner">
+      <div><strong>AgriSathi</strong> — Farm &amp; Poultry Management<br />Developer: Aayush Lamichhane<br /><span>Effective 23 December 2026 · Last updated 24 December 2026 · Draft pending confirmation</span><br /><a href="mailto:agrisathi18@gmail.com">agrisathi18@gmail.com</a></div>
+      <nav class="footer-links" aria-label="Footer navigation"><a href="../">Home</a><a href="./">Privacy Policy</a><a href="../terms/">Terms</a><a href="../delete-account/">Delete Account</a><a href="../contact/">Contact</a></nav>
+    </div></footer>
+  </body>
+</html>

@@ -1,0 +1,93 @@
+# AgriSathi Legal Website
+
+Static, dependency-free HTML pages for AgriSathi (`com.aayushlamichhane.agrisathi`). The site is prepared for the GitHub Pages project URL:
+
+`https://aayuwack.github.io/agrisathi-legal/`
+
+The website has **not** been pushed or published. Its legal pages remain visibly marked as drafts because developer confirmations are outstanding.
+
+## Website files
+
+| Path | Purpose |
+| --- | --- |
+| `index.html` | Home page and links to all public documents |
+| `privacy-policy/index.html` | Privacy Policy at `/privacy-policy/` |
+| `terms/index.html` | Terms at `/terms/` |
+| `delete-account/index.html` | Public account-deletion instructions at `/delete-account/` |
+| `contact/index.html` | Support and privacy contact at `/contact/` |
+| `privacy-policy.html`, `terms.html`, `contact.html` | Compatibility redirects to the directory-based pages |
+| `css/style.css` | Existing responsive AgriSathi style, retained |
+| `assets/Agri Sathi.svg` | Existing logo, retained |
+| `js/main.js` | Existing unused, dependency-free script, retained |
+| `.nojekyll` | Prevents GitHub Pages from processing the site with Jekyll |
+
+All page assets and internal links use relative paths. Canonical URLs use the HTTPS GitHub Pages project base and trailing-slash routes. No external fonts or runtime CDN assets are required.
+
+## Public URLs
+
+- Home: `https://aayuwack.github.io/agrisathi-legal/`
+- Privacy Policy: `https://aayuwack.github.io/agrisathi-legal/privacy-policy/`
+- Terms: `https://aayuwack.github.io/agrisathi-legal/terms/`
+- Account deletion: `https://aayuwack.github.io/agrisathi-legal/delete-account/`
+- Contact: `https://aayuwack.github.io/agrisathi-legal/contact/`
+
+GitHub Pages serves each directory's `index.html`, so these paths do not depend on extensionless-file fallback behavior. The old `.html` pages redirect to their directory routes.
+
+## Application behavior described
+
+- Google Sign-In uses Firebase Authentication. Name, email address and profile photo may be available from the signed-in profile.
+- Farm and agriculture records, poultry management records, and financial/expense records are stored in the local Drift/SQLite database. Firebase account deletion does not automatically delete this local data.
+- JSON backup format v2 supports all ten Drift tables, reads v1 backups, and has merge and replace restore modes. Export is handed to Android's share sheet; the destination chosen by the user may store or transmit the file.
+- There is no claim of automatic cloud backup or synchronization.
+- The app supports Firebase Authentication account deletion, Google reauthentication when required, and session cleanup following successful deletion. The webpage itself does not delete accounts. Email requests use a real `mailto:` link; there is no website deletion-request backend.
+- The intended audience is adult farmers and farm owners.
+
+## Confirmations required before removing draft notices
+
+The following items are visibly pending on the legal pages:
+
+1. Firebase Console and Google OAuth settings.
+2. Firebase services enabled in the actual release build.
+3. Final policy consistency and data-retention verification.
+
+Do not treat this draft as a final legal review or submit the policy to Google Play as final before those confirmations are complete. No fixed deletion-processing timeline or retention period is claimed.
+
+## Repository and deployment preparation
+
+The website folder is not a standalone Git repository. The enclosing `D:\` Git repository currently has remote `BattiNala/mobile-app`; the website files are untracked there. Do not stage or push this website from that enclosing repository, and do not push or publish without approval.
+
+After approval:
+
+1. Create or use the intended public repository `aayuwack/agrisathi-legal`.
+2. Clone that repository into a separate clean folder, then copy the website's files and directories into its root. Copy `.nojekyll` explicitly because it is a hidden file.
+3. Review the destination's Git status. Commit and push only the approved website files to the intended repository.
+4. In GitHub, open **Settings → Pages**. Select **Deploy from a branch**, choose `main` and the `/ (root)` folder, then save.
+5. Enable **Enforce HTTPS** when that option is available.
+6. After GitHub reports a successful Pages deployment, verify every public URL above over HTTPS, including the logo and stylesheet. The website has not been published or tested remotely yet.
+
+Example PowerShell copy commands after cloning to a separate destination:
+
+```powershell
+$source = 'D:\agrisathi-legal'
+$destination = 'C:\work\agrisathi-legal'
+Get-ChildItem -Force $source | Where-Object { $_.Name -ne '.nojekyll' } |
+  Copy-Item -Destination $destination -Recurse -Force
+Copy-Item -LiteralPath "$source\.nojekyll" -Destination $destination -Force
+git -C $destination status --short
+```
+
+Do not run commit or push commands until the destination, changes and publication are explicitly approved.
+
+## Local preview and checks
+
+Start a static server from PowerShell:
+
+```powershell
+python -m http.server 8000 --directory D:\agrisathi-legal
+```
+
+Open `http://localhost:8000/` and test the four directory paths listed above. The page routes, relative assets, internal links, mailto links, mobile layout and local HTTP responses should be checked before deployment. `WORK_SUMMARY.md` records the checks performed for this revision.
+
+## Scope and sensitive files
+
+This update changes website files only. It does not modify the Flutter project, deploy the site, or configure Firebase/Google Cloud. Do not add Firebase configuration files, API keys, keystores, signing credentials or passwords to this static website.
