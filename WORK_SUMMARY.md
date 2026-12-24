@@ -29,7 +29,7 @@ Updated the static website in `D:\agrisathi-legal` only. The Flutter project was
 - Describe account deletion, reauthentication if required, and sign-in session cleanup after successful deletion.
 - Cover user-selected backup destinations, data storage/security without unverified encryption promises, third-party authentication providers, retention and deletion without inventing periods or guarantees.
 - Identify adult farmers and farm owners, not children, as the confirmed intended audience.
-- Keep publisher final confirmation, OAuth/Firebase configuration, release-build Firebase services, and final policy/retention consistency visibly marked as pending. The adult audience is confirmed. The effective date remains **23 December 2026**; the website revision's last-updated date is **24 December 2026**.
+- Display a single **Important Notice — Pending Final Verification** notice on all five rendered pages, stating that the documents are provisional and will be finalized once the developer confirms the pending items. The detailed pending list in `privacy-policy/index.html` covers Firebase/Google OAuth configuration, services in the signed production release (without assuming use from dependencies), final legal policy review (retention, deletion, backup and third-party processing), and publisher final confirmation. The adult audience is confirmed. The effective date remains **23 December 2026**; the website revision's last-updated date is **24 December 2026**.
 
 ## Account deletion page
 

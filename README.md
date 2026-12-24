@@ -4,7 +4,7 @@ Static, dependency-free HTML pages for AgriSathi (`com.aayushlamichhane.agrisath
 
 `https://aayuwack.github.io/agrisathi-legal/`
 
-The website has **not** been pushed or published. Its legal pages remain visibly marked as drafts because developer confirmations are outstanding.
+The website has **not** been pushed or published. Its legal pages display the **Important Notice — Pending Final Verification** notice because developer confirmations are outstanding.
 
 ## Website files
 
@@ -43,16 +43,16 @@ GitHub Pages serves each directory's `index.html`, so these paths do not depend 
 - The intended audience is adult farmers and farm owners, not children (confirmed).
 - Publisher: Aayush Lamichhane, listed as an individual developer based on the information shared; final confirmation is still pending. Support: `agrisathi18@gmail.com`.
 
-## Confirmations required before removing draft notices
+## Pending final verification
 
-The following items are visibly pending on the legal pages:
+All five rendered pages display the same **Important Notice — Pending Final Verification** notice stating that the legal documents are provisional. The following items still require developer confirmation:
 
-1. Publisher identity (Aayush Lamichhane as an individual developer, based on the information shared).
-2. Firebase Console and Google OAuth settings.
-3. Firebase services enabled in the actual release build.
-4. Final policy consistency and data-retention verification.
+1. **Firebase and Google OAuth configuration:** actual Firebase Authentication configuration and Google OAuth settings, including requested permissions/scopes.
+2. **Firebase services in the production release:** which services are enabled and used in the signed release build (for example Analytics, Crashlytics, Firestore, Cloud Storage and Cloud Messaging). A dependency in the project is not treated as evidence that a service is used.
+3. **Final legal policy review:** that the Privacy Policy, Terms & Conditions and Account Deletion page accurately describe actual app behavior, including data retention, deletion procedures, backup handling and third-party data processing. No retention periods, security guarantees or legal commitments are invented.
+4. **Publisher identity:** Aayush Lamichhane as an individual developer, based on the information shared; final confirmation is still pending.
 
-Do not treat this draft as a final legal review or submit the policy to Google Play as final before those confirmations are complete. No fixed deletion-processing timeline or retention period is claimed.
+Do not remove the notice or treat these documents as final before those confirmations are complete, and do not submit the policy to Google Play as final. No fixed deletion-processing timeline or retention period is claimed.
 
 ## Repository and deployment preparation
 
