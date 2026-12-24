@@ -10,7 +10,7 @@ Updated the static website in `D:\agrisathi-legal` only. The Flutter project was
 
 ## Updated and added
 
-- Updated `index.html` with links to all four public legal/support routes, accurate app behavior, support email and draft status. The confirmed individual developer is Aayush Lamichhane.
+- Updated `index.html` with links to all four public legal/support routes, accurate app behavior, support email and draft status. Publisher: Aayush Lamichhane (individual developer, based on the information shared; final confirmation still pending).
 - Replaced the outdated policy, terms and contact content with directory-based pages:
   - `privacy-policy/index.html`
   - `terms/index.html`
@@ -28,8 +28,8 @@ Updated the static website in `D:\agrisathi-legal` only. The Flutter project was
 - Describe JSON backup v2 (all ten tables), v1 backward compatibility, merge and replace restore, and Android share-sheet behavior. No cloud synchronization or automatic cloud backup is claimed.
 - Describe account deletion, reauthentication if required, and sign-in session cleanup after successful deletion.
 - Cover user-selected backup destinations, data storage/security without unverified encryption promises, third-party authentication providers, retention and deletion without inventing periods or guarantees.
-- Identify adult farmers and farm owners as the intended audience.
-- Keep OAuth/Firebase configuration, release-build Firebase services, and final policy/retention consistency visibly marked as pending. Developer identity and adult audience are confirmed. The effective date remains **23 December 2026**; the website revision's last-updated date is **24 December 2026**.
+- Identify adult farmers and farm owners, not children, as the confirmed intended audience.
+- Keep publisher final confirmation, OAuth/Firebase configuration, release-build Firebase services, and final policy/retention consistency visibly marked as pending. The adult audience is confirmed. The effective date remains **23 December 2026**; the website revision's last-updated date is **24 December 2026**.
 
 ## Account deletion page
 

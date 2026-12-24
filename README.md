@@ -39,16 +39,18 @@ GitHub Pages serves each directory's `index.html`, so these paths do not depend 
 - Farm and agriculture records, poultry management records, and financial/expense records are stored in the local Drift/SQLite database. Firebase account deletion does not automatically delete this local data.
 - JSON backup format v2 supports all ten Drift tables, reads v1 backups, and has merge and replace restore modes. Export is handed to Android's share sheet; the destination chosen by the user may store or transmit the file.
 - There is no claim of automatic cloud backup or synchronization.
-- The app supports Firebase Authentication account deletion, Google reauthentication when required, and session cleanup following successful deletion. The webpage itself does not delete accounts. Email requests use a real `mailto:` link; there is no website deletion-request backend.
-- The intended audience is adult farmers and farm owners.
+- Firebase Authentication account deletion is implemented, with Google reauthentication when required and session cleanup following successful deletion. Local farm and poultry records are preserved. The webpage itself does not delete accounts. Email requests use a real `mailto:` link; there is no website deletion-request backend.
+- The intended audience is adult farmers and farm owners, not children (confirmed).
+- Publisher: Aayush Lamichhane, listed as an individual developer based on the information shared; final confirmation is still pending. Support: `agrisathi18@gmail.com`.
 
 ## Confirmations required before removing draft notices
 
 The following items are visibly pending on the legal pages:
 
-1. Firebase Console and Google OAuth settings.
-2. Firebase services enabled in the actual release build.
-3. Final policy consistency and data-retention verification.
+1. Publisher identity (Aayush Lamichhane as an individual developer, based on the information shared).
+2. Firebase Console and Google OAuth settings.
+3. Firebase services enabled in the actual release build.
+4. Final policy consistency and data-retention verification.
 
 Do not treat this draft as a final legal review or submit the policy to Google Play as final before those confirmations are complete. No fixed deletion-processing timeline or retention period is claimed.
 

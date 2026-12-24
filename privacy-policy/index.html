@@ -30,14 +30,14 @@
           <div class="meta-grid">
             <div class="meta-item"><span class="meta-label">Application</span><span class="meta-value">AgriSathi</span></div>
             <div class="meta-item"><span class="meta-label">Package ID</span><span class="meta-value">com.aayushlamichhane.agrisathi</span></div>
-            <div class="meta-item"><span class="meta-label">Developer</span><span class="meta-value">Aayush Lamichhane</span></div>
+            <div class="meta-item"><span class="meta-label">Publisher</span><span class="meta-value">Aayush Lamichhane (individual developer)</span></div>
             <div class="meta-item"><span class="meta-label">Effective date</span><span class="meta-value">23 December 2026</span></div>
             <div class="meta-item"><span class="meta-label">Last updated</span><span class="meta-value">24 December 2026</span></div>
           </div>
         </div>
         <div class="note note--warning">
           <p class="note-title">Draft notice — developer confirmation required</p>
-          <p>This policy is not final. Firebase and Google OAuth settings, the services in the actual release build, and final policy consistency and retention details remain pending verification. Keep this notice until those confirmations are complete.</p>
+          <p>This policy is not final. Firebase and Google OAuth settings, services in the actual release build, and final policy consistency and retention details remain pending verification. Publisher: Aayush Lamichhane (individual developer, based on the information shared; final confirmation still pending). Keep this draft notice until these items are confirmed.</p>
         </div>
         <div class="page-layout">
           <details class="toc" open>
@@ -83,7 +83,7 @@
               <section id="authentication" class="section-anchor">
                 <h2>4. Google Sign-In and Firebase Authentication</h2>
                 <p>Google Sign-In authenticates you with Google and supplies an identity token that AgriSathi uses with Firebase Authentication. Profile fields such as name, email and photo are shown where available. Authentication requires an internet connection and is provided by Google and Firebase under their applicable terms and privacy practices.</p>
-                <p>AgriSathi includes an account-deletion flow for the Firebase Authentication account. Firebase may require a recent sign-in; if so, the app asks you to authenticate again with Google and retries deletion. After successful deletion, the app attempts to clear its Google and Firebase sign-in sessions. This process does not delete your Google account or local farm and poultry records.</p>
+                <p>AgriSathi implements an account-deletion flow for the Firebase Authentication account. Firebase may require a recent sign-in; if so, the app asks you to authenticate again with Google and retries deletion. After successful deletion, the app attempts to clear its Google and Firebase sign-in sessions. This process does not delete your Google account and preserves local farm and poultry records.</p>
                 <p>Pending verification: the final OAuth scopes, Firebase Console settings and Firebase services enabled in the release build must be checked by the developer. No claim about additional Firebase services is made here.</p>
               </section>
               <section id="backup" class="section-anchor">
@@ -109,12 +109,14 @@
               </section>
               <section id="audience" class="section-anchor">
                 <h2>9. Intended audience</h2>
-                <p>AgriSathi is intended for adult farmers and farm owners. Children are not the intended audience. The app's audience declaration and any applicable child-safety statements should be reviewed in the relevant store settings by the developer.</p>
+                <p>Confirmed: AgriSathi is intended for adult farmers and farm owners. Children are not the intended audience.</p>
               </section>
               <section id="pending" class="section-anchor">
                 <h2>10. Pending developer verification</h2>
+                <p>Based on the information shared, the app's audience is adults (not children, confirmed); authentication uses Firebase Authentication with Google Sign-In; farm and poultry records are stored locally in Drift/SQLite; Firebase account deletion is implemented and preserves local farm and poultry records; JSON backup version 2 covers all ten database tables; and support is available at <a href="mailto:agrisathi18@gmail.com">agrisathi18@gmail.com</a>.</p>
                 <p>This document remains a draft until the following are confirmed:</p>
                 <ul>
+                  <li>Publisher identity: Aayush Lamichhane as an individual developer (based on the information shared; final confirmation still pending);</li>
                   <li>Firebase Console and Google OAuth settings, including consent-screen configuration;</li>
                   <li>Firebase services enabled in the actual release build;</li>
                   <li>Final consistency of this policy with the release build and confirmation of applicable data-retention behavior.</li>
@@ -124,7 +126,7 @@
               <section id="contact" class="section-anchor">
                 <h2>11. Contact and privacy requests</h2>
                 <p>For general support, privacy questions, account deletion requests or other data-related requests, email <a href="mailto:agrisathi18@gmail.com">agrisathi18@gmail.com</a>. Please include “AgriSathi” and the type of request in the subject, and the Google account email used with the app if relevant. Do not send passwords, sign-in codes or identity tokens.</p>
-                <p>See the <a href="../contact/">Contact page</a> or the <a href="../delete-account/">Delete Account page</a>. The developer is Aayush Lamichhane; no business address is published.</p>
+                <p>See the <a href="../contact/">Contact page</a> or the <a href="../delete-account/">Delete Account page</a>. The publisher is Aayush Lamichhane (individual developer, based on the information shared; final confirmation still pending); no business address is published.</p>
               </section>
             </article>
           </div>
@@ -132,7 +134,7 @@
       </div>
     </main>
     <footer class="site-footer"><div class="container footer-inner">
-      <div><strong>AgriSathi</strong> — Farm &amp; Poultry Management<br />Developer: Aayush Lamichhane<br /><span>Effective 23 December 2026 · Last updated 24 December 2026 · Draft pending confirmation</span><br /><a href="mailto:agrisathi18@gmail.com">agrisathi18@gmail.com</a></div>
+      <div><strong>AgriSathi</strong> — Farm &amp; Poultry Management<br />Publisher: Aayush Lamichhane (individual developer)<br /><span>Effective 23 December 2026 · Last updated 24 December 2026 · Draft pending confirmation</span><br /><a href="mailto:agrisathi18@gmail.com">agrisathi18@gmail.com</a></div>
       <nav class="footer-links" aria-label="Footer navigation"><a href="../">Home</a><a href="./">Privacy Policy</a><a href="../terms/">Terms</a><a href="../delete-account/">Delete Account</a><a href="../contact/">Contact</a></nav>
     </div></footer>
   </body>
