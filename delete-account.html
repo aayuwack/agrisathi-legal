@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Request Account Deletion — AgriSathi</title>
+    <meta
+      name="description"
+      content="Request deletion of your AgriSathi account and associated Firebase Authentication data, and learn how to remove local farm and poultry records separately."
+    />
+    <link
+      rel="canonical"
+      href="https://aayuwack.github.io/agrisathi-legal/delete-account.html"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./">
+          <img
+            class="brand-mark"
+            src="assets/Agri%20Sathi.svg"
+            alt="AgriSathi logo"
+            width="42"
+            height="42"
+          />
+          <span class="brand-text">
+            <span class="brand-name">AgriSathi</span>
+            <span class="brand-tagline">Farm &amp; Poultry Management</span>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="./">Home</a>
+          <a href="privacy-policy/">Privacy Policy</a>
+          <a href="terms/">Terms</a>
+          <a href="./delete-account.html" aria-current="page">Delete Account</a>
+          <a href="contact/">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="container">
+        <div class="hero">
+          <span class="eyebrow">Account and data requests</span>
+          <h1>Request Account Deletion</h1>
+          <p>
+            Use the form below to request deletion of your AgriSathi account and
+            associated Firebase Authentication data. Your request is sent to the
+            developer at
+            <a href="mailto:agrisathi18@gmail.com">agrisathi18@gmail.com</a> for
+            review and verification. Submitting this form does not automatically
+            delete your account or local app records.
+          </p>
+          <div class="meta-grid">
+            <div class="meta-item">
+              <span class="meta-label">Application</span>
+              <span class="meta-value">AgriSathi</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Package ID</span>
+              <span class="meta-value">com.aayushlamichhane.agrisathi</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Publisher</span>
+              <span class="meta-value">Aayush Lamichhane (individual developer)</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Support contact</span>
+              <span class="meta-value">
+                <a href="mailto:agrisathi18@gmail.com">agrisathi18@gmail.com</a>
+              </span>
+            </div>
+          </div>
+          <div class="button-row">
+            <a class="button button--outline" href="privacy-policy/">Read Privacy Policy</a>
+            <a class="button button--outline" href="./">Return to Main Website</a>
+          </div>
+        </div>
+
+        <div class="note note--warning">
+          <p class="note-title">Important Notice — Pending Final Verification</p>
+          <p>
+            Certain details of AgriSathi's Firebase and Google authentication
+            configuration, services used in the production release, and final
+            data retention and legal policy requirements are still undergoing
+            verification.
+          </p>
+          <p>
+            The legal documents are currently provisional. They will be
+            finalized and updated once these details have been confirmed by the
+            developer.
+          </p>
+        </div>
+
+        <div class="page-layout single-column">
+          <div class="content">
+            <article class="card" id="deletion-form-section">
+              <h2>Deletion request form</h2>
+              <p class="form-lead">
+                Fill in the details below and submit your request. The developer
+                will review it and may contact you to verify that you control the
+                account before processing deletion.
+              </p>
+
+              <div
+                id="form-status"
+                class="form-status"
+                role="status"
+                aria-live="polite"
+                hidden
+              >
+                <p class="form-status-title" id="status-title"></p>
+                <p class="form-status-message" id="status-message"></p>
+                <p id="status-fallback" hidden>
+                  You can also send your request directly by
+                  <a id="status-mailto" href="mailto:agrisathi18@gmail.com"
+                    >emailing agrisathi18@gmail.com</a
+                  >.
+                </p>
+              </div>
+
+              <!-- Replace YOUR_FORM_ID with your Formspree form ID (configured
+                   to forward submissions to agrisathi18@gmail.com). Keep it in
+                   sync with FORMSPREE_ENDPOINT in js/delete-account.js. -->
+              <form
+                id="deletion-request-form"
+                class="deletion-form"
+                action="https://formspree.io/f/YOUR_FORM_ID"
+                method="POST"
+              >
+                <input
+                  type="hidden"
+                  name="_subject"
+                  value="AgriSathi account deletion request"
+                />
+                <input type="hidden" name="_replyto" id="_replyto" value="" />
+                <input
+                  type="hidden"
+                  name="destination_email"
+                  id="destination_email"
+                  value="agrisathi18@gmail.com"
+                />
+
+                <div class="field-row">
+                  <div class="field">
+                    <label class="field-label" for="request-email">
+                      Registered email address<span class="required-mark" aria-hidden="true">*</span>
+                    </label>
+                    <input
+                      type="email"
+                      id="request-email"
+                      name="email"
+                      autocomplete="email"
+                      inputmode="email"
+                      maxlength="254"
+                      placeholder="you@example.com"
+                      required
+                      aria-describedby="email-error"
+                    />
+                    <span class="field-hint">The Google account email used to sign in to AgriSathi.</span>
+                    <p class="field-error" id="email-error"></p>
+                  </div>
+
+                  <div class="field">
+                    <label class="field-label" for="request-name">
+                      Full name<span class="optional-mark">(optional)</span>
+                    </label>
+                    <input
+                      type="text"
+                      id="request-name"
+                      name="name"
+                      autocomplete="name"
+                      maxlength="120"
+                      placeholder="Your full name"
+                      aria-describedby="name-error"
+                    />
+                    <p class="field-error" id="name-error"></p>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label class="field-label" for="request-reason">
+                    Reason for deletion<span class="optional-mark">(optional)</span>
+                  </label>
+                  <select
+                    id="request-reason"
+                    name="reason"
+                    aria-describedby="reason-error"
+                  >
+                    <option value="">Select a reason (optional)</option>
+                    <option value="No longer using AgriSathi">No longer using AgriSathi</option>
+                    <option value="Privacy concerns">Privacy concerns</option>
+                    <option value="Switching to another application">Switching to another application</option>
+                    <option value="Other">Other</option>
+                  </select>
+                  <p class="field-error" id="reason-error"></p>
+                </div>
+
+                <div class="field">
+                  <label class="field-label" for="request-comments">
+                    Additional comments<span class="optional-mark">(optional)</span>
+                  </label>
+                  <textarea
+                    id="request-comments"
+                    name="comments"
+                    maxlength="1000"
+                    placeholder="Anything else you would like the developer to know"
+                    aria-describedby="comments-error"
+                  ></textarea>
+                  <p class="field-error" id="comments-error"></p>
+                </div>
+
+                <div class="field">
+                  <div class="checkbox-panel" id="confirmation-panel">
+                    <input
+                      type="checkbox"
+                      id="request-confirmation"
+                      name="confirmation"
+                      value="yes"
+                      required
+                      aria-describedby="confirmation-error"
+                    />
+                    <label for="request-confirmation">
+                      I confirm that I want to request deletion of my AgriSathi
+                      account and associated data.
+                    </label>
+                  </div>
+                  <p class="field-error" id="confirmation-error"></p>
+                </div>
+
+                <!-- Spam protection honeypot: hidden from real users. -->
+                <div class="honeypot" aria-hidden="true">
+                  <label for="_gotcha">Leave this field empty</label>
+                  <input
+                    type="text"
+                    id="_gotcha"
+                    name="_gotcha"
+                    tabindex="-1"
+                    autocomplete="off"
+                  />
+                </div>
+
+                <div class="form-actions">
+                  <button
+                    type="submit"
+                    class="button button--primary button--submit"
+                    id="submit-request"
+                  >
+                    <span class="spinner" aria-hidden="true"></span>
+                    <span id="submit-label">Submit Deletion Request</span>
+                  </button>
+                  <span class="field-hint">Fields marked * are required.</span>
+                </div>
+              </form>
+
+              <div class="note">
+                <p class="note-title">Do not send authentication secrets</p>
+                <p>
+                  Never include your password, sign-in codes, identity tokens or
+                  other credentials in this form or by email. The developer may
+                  ask for limited additional information to verify account
+                  ownership before deleting your account.
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2>How the deletion process works</h2>
+              <ol class="process-list">
+                <li>
+                  <strong>Use the in-app control if you can sign in.</strong>
+                  Firebase Authentication account deletion is implemented in
+                  AgriSathi. Open the in-app <strong>Delete Account</strong>
+                  control and confirm the deletion. Firebase may require a recent
+                  Google sign-in; if prompted, complete Google reauthentication
+                  so the app can retry.
+                </li>
+                <li>
+                  <strong>Submit this request form if you need assistance.</strong>
+                  If you cannot use the in-app control, complete the form above
+                  or email
+                  <a
+                    href="mailto:agrisathi18@gmail.com?subject=AgriSathi%20account%20deletion%20request"
+                    >agrisathi18@gmail.com</a
+                  >
+                  with the subject <strong>AgriSathi account deletion request</strong>.
+                </li>
+                <li>
+                  <strong>Review and ownership verification.</strong>
+                  The developer reviews the request and may contact you to
+                  verify that you control the account. No fixed processing
+                  timeline has been confirmed or promised; an estimate can be
+                  provided when your request is acknowledged.
+                </li>
+                <li>
+                  <strong>Account deletion and confirmation.</strong>
+                  Once the request and ownership are sufficiently verified, the
+                  developer can process Firebase Authentication account deletion
+                  and reply to your request. Your Google account itself is not
+                  deleted.
+                </li>
+                <li>
+                  <strong>Remove local records separately.</strong>
+                  Deleting your Firebase account does not automatically delete
+                  farm, agriculture, poultry, financial or expense records stored
+                  in the app's local Drift/SQLite database, or JSON backup files
+                  you saved or shared elsewhere.
+                </li>
+              </ol>
+            </article>
+
+            <article class="card">
+              <section id="what-is-deleted" class="section-anchor">
+                <h2>What account information is deleted</h2>
+                <p>
+                  A successful Firebase Authentication deletion removes the
+                  AgriSathi Firebase Authentication user account, including its
+                  Firebase user identifier and the authentication profile
+                  information maintained for that account, such as email,
+                  display name and profile photo where present. Provider-side
+                  logs, backups and other Firebase project data and their
+                  retention depend on the final project configuration and
+                  provider policies, which are pending developer verification.
+                </p>
+              </section>
+
+              <section id="local-data" class="section-anchor">
+                <h2>Removing local records and backups</h2>
+                <p>
+                  To remove local app data, open Android Settings → Apps →
+                  AgriSathi → Storage (menu names vary by Android version and
+                  device) and clear the app's storage/data. Alternatively,
+                  uninstall AgriSathi. Clearing storage or uninstalling can
+                  permanently remove local records that you have not backed up.
+                  Remove exported JSON backup copies separately from each place
+                  where you saved or shared them.
+                </p>
+              </section>
+
+              <section id="related" class="section-anchor">
+                <h2>Related documents and contact</h2>
+                <ul class="link-list">
+                  <li>
+                    <a href="privacy-policy/"
+                      >Privacy Policy
+                      <span>Data collection, storage, sharing, retention and deletion</span></a
+                    >
+                  </li>
+                  <li>
+                    <a href="terms/"
+                      >Terms &amp; Conditions
+                      <span>Responsible use and general limitations</span></a
+                    >
+                  </li>
+                  <li>
+                    <a href="contact/"
+                      >Contact
+                      <span>Support and privacy request contact details</span></a
+                    >
+                  </li>
+                </ul>
+                <div class="note">
+                  <p class="note-title">Prefer email?</p>
+                  <p>
+                    Send your request to
+                    <a href="mailto:agrisathi18@gmail.com">agrisathi18@gmail.com</a>
+                    with the subject <strong>AgriSathi account deletion request</strong>.
+                  </p>
+                </div>
+              </section>
+            </article>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>AgriSathi</strong> — Farm &amp; Poultry Management<br />
+          Publisher: Aayush Lamichhane (individual developer)<br />
+          <span>Last updated 25 December 2026 · Provisional — pending final verification</span><br />
+          <a href="mailto:agrisathi18@gmail.com">agrisathi18@gmail.com</a>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="./">Home</a>
+          <a href="privacy-policy/">Privacy Policy</a>
+          <a href="terms/">Terms</a>
+          <a href="./delete-account.html">Delete Account</a>
+          <a href="contact/">Contact</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="js/delete-account.js" defer></script>
+  </body>
+</html>

@@ -45,6 +45,14 @@ The page provides:
 
 The page does not automatically delete accounts and contains no fake form or website backend. No fixed request-processing timeline is confirmed.
 
+## Account Deletion Request form (25 December 2026 revision)
+
+- Added `delete-account.html` with the **Request Account Deletion** page, AgriSathi branding, Privacy Policy and Home links, the pending-verification notice, preserved deletion-process guidance, and a styled responsive deletion request form (registered email, optional full name, optional reason dropdown, optional comments, required confirmation checkbox).
+- Added `js/delete-account.js` for custom accessible validation, honeypot / minimum fill-time / cooldown spam checks, and Formspree AJAX submission to the developer's `agrisathi18@gmail.com` inbox. The endpoint is configured with a documented `YOUR_FORM_ID` placeholder in both `js/delete-account.js` and the form's `action` attribute; success is shown only after the form service confirms submission. A `mailto:` fallback is offered on errors or when unconfigured.
+- Extended `css/style.css` additively with form, status, process-list and responsive styles using the existing AgriSathi palette.
+- Replaced `delete-account/index.html` with a compatibility redirect to `../delete-account.html` and updated internal links to point directly to the new page.
+- Documented Formspree setup and destination email configuration in `README.md`.
+
 ## Deployment and repository status
 
 The four directory routes have their own `index.html` files, and internal page links point to those routes. The existing `.html` pages redirect for compatibility. `.nojekyll` is present.
