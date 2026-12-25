@@ -1,10 +1,9 @@
 /* AgriSathi Account Deletion Request — static form handler
  *
- * SETUP (required before the form can accept requests):
- * 1. Create a free form at https://formspree.io/ and set its notification /
- *    destination email to agrisathi18@gmail.com.
- * 2. Replace "YOUR_FORM_ID" below with the Formspree form ID, and replace the
- *    same placeholder in the <form action="..."> attribute in
+ * SETUP:
+ * 1. The Formspree form below is configured to deliver requests to
+ *    agrisathi18@gmail.com. If the form is ever replaced, update both
+ *    FORMSPREE_ENDPOINT here and the <form action="..."> attribute in
  *    delete-account.html (the no-JavaScript fallback).
  *
  * Formspree's form ID is a public form endpoint, not an API key. Never put
@@ -13,9 +12,8 @@
 (function () {
   "use strict";
 
-  var FORMSPREE_ENDPOINT = "https://formspree.io/f/YOUR_FORM_ID";
+  var FORMSPREE_ENDPOINT = "https://formspree.io/f/xjyrjypn";
   var SUPPORT_EMAIL = "agrisathi18@gmail.com";
-  var PLACEHOLDER = "YOUR_FORM_ID";
   var MIN_FILL_MS = 1500;
   var SUBMIT_COOLDOWN_MS = 30000;
   var ALLOWED_REASONS = [
@@ -274,17 +272,6 @@
     }
 
     var fallbackHref = buildMailto();
-
-    // Never report success while the Formspree endpoint is still a placeholder.
-    if (FORMSPREE_ENDPOINT.indexOf(PLACEHOLDER) !== -1) {
-      showStatus(
-        "error",
-        "Request not sent — form setup needed",
-        "The deletion request form has not been connected to a form endpoint yet, so nothing was submitted. Please email agrisathi18@gmail.com directly using the link below, or ask the developer to configure the Formspree endpoint.",
-        fallbackHref
-      );
-      return;
-    }
 
     if (fields.replyto) {
       fields.replyto.value = fields.email.value.trim();

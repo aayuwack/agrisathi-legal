@@ -35,18 +35,15 @@ All page assets and internal links use relative paths. Canonical URLs use the HT
 
 GitHub Pages serves each directory's `index.html`, so the directory paths do not depend on extensionless-file fallback behavior. The old `.html` pages redirect to their directory routes, and `/delete-account/` redirects to `delete-account.html`.
 
-## Account deletion request form setup (required)
+## Account deletion request form setup
 
-The static site has no backend server. The form uses [Formspree](https://formspree.io/) to deliver requests to `agrisathi18@gmail.com`:
+The static site has no backend server. The form uses [Formspree](https://formspree.io/) (`https://formspree.io/f/xjyrjypn`) to deliver requests to **`agrisathi18@gmail.com`**. Confirm in the Formspree dashboard that this form's notification / destination email is `agrisathi18@gmail.com`, and test one live submission.
 
-1. Create a free Formspree form and set its destination / notification email to **`agrisathi18@gmail.com`**.
-2. Copy the form ID from the Formspree dashboard.
-3. Replace `YOUR_FORM_ID` in **both** places:
-   - `FORMSPREE_ENDPOINT` near the top of `js/delete-account.js`
-   - the `action="https://formspree.io/f/YOUR_FORM_ID"` attribute on `<form id="deletion-request-form">` in `delete-account.html` (no-JavaScript fallback)
-4. Test the live form once and confirm the request arrives at `agrisathi18@gmail.com`.
+If the Formspree form is ever replaced, update the endpoint in **both** places:
+- `FORMSPREE_ENDPOINT` near the top of `js/delete-account.js`
+- the `action` attribute on `<form id="deletion-request-form">` in `delete-account.html` (no-JavaScript fallback)
 
-Until both placeholders are replaced, the form **will not submit** and will display an error with a direct `mailto:` fallback to `agrisathi18@gmail.com`. It never shows a success message unless the form service confirms a successful submission. No API keys, passwords or secret credentials are placed in frontend code; the Formspree form ID is a public form endpoint.
+The form never shows a success message unless the form service confirms a successful submission; on failure it displays an error with a direct `mailto:` fallback to `agrisathi18@gmail.com`. No API keys, passwords or secret credentials are placed in frontend code; the Formspree form ID is a public form endpoint.
 
 The form validates the required registered email address and confirmation checkbox, includes a honeypot and minimum fill-time / cooldown checks for basic spam protection, and sends `_subject` and `_replyto` fields with each submission.
 
